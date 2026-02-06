@@ -1,0 +1,77 @@
+@font-face {
+    font-family: 'SevenSeg';
+    src: url('digital-7.ttf');
+}
+
+body{
+    display: flex;
+    text-align: center;
+    border: none;
+    margin: auto auto;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    background: #160342;
+    background-size: cover;
+    width: 800px;
+    max-width: 90%;
+    color: aliceblue;
+
+
+}
+.home,
+.guest {
+    font-size: 40px;
+    margin-top: 30px;
+    color: #d4e3ea;
+}
+      
+#reset {
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+ 
+#disply-pl, 
+#disply-el {
+    font-size: 100px;
+    font-family: 'SevenSeg', monospace;
+    background: black;
+    color: rgb(242, 84, 84);
+    width: 100px;
+    padding: 50px 50px;
+    border-radius: 12px;
+    box-shadow: inset 0 0 20px #000;
+}
+.div1, .div2 {
+    margin: auto auto;
+}
+button {
+    
+    padding: 5px 20px;
+    color: rgb(1, 7, 12);
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+
+
+}
+.divB1,
+.divB2 {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+#time {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    opacity: 0.85;
+}
